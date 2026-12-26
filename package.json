@@ -35,7 +35,7 @@
     "eslint": "^10.7.0",
     "flag-icons": "^7.5.0",
     "happy-dom": "^20.0.0",
-    "storybook": "^10.2.15",
+    "storybook": "^10.6.2",
     "typescript": "^5.9.3",
     "vite": "^7.3.1",
     "vitest": "^4.0.18",
