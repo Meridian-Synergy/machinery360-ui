@@ -57,7 +57,7 @@ withDefaults(defineProps<{
   background: var(--mc-bucket-hue);
 }
 
-.mc-bucket--past    { --mc-bucket-hue: var(--mc-bucket-past, #b26a00); }
+.mc-bucket--past    { --mc-bucket-hue: var(--mc-bucket-past, #9a5b00); }
 .mc-bucket--overdue { --mc-bucket-hue: var(--mc-bucket-overdue, #c0392b); }
 .mc-bucket--due     { --mc-bucket-hue: var(--mc-bucket-due, #1560a8); }
 .mc-bucket--soon    { --mc-bucket-hue: var(--mc-bucket-soon, #66707d); }

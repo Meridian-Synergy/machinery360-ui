@@ -108,7 +108,7 @@ const hasDetail = computed(() => props.points.length > 0 || props.steps.length >
   border-radius: var(--mc-radius-md, 8px);
   padding: var(--mc-space-md, 16px);
 }
-.mc-task:has(.mc-bucket--past)    { border-left-color: var(--mc-bucket-past, #b26a00); }
+.mc-task:has(.mc-bucket--past)    { border-left-color: var(--mc-bucket-past, #9a5b00); }
 .mc-task:has(.mc-bucket--overdue) { border-left-color: var(--mc-bucket-overdue, #c0392b); }
 .mc-task:has(.mc-bucket--due)     { border-left-color: var(--mc-bucket-due, #1560a8); }
 .mc-task:has(.mc-bucket--soon)    { border-left-color: var(--mc-bucket-soon, #66707d); }

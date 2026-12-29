@@ -147,7 +147,7 @@ const items = computed(() => {
   background: var(--mc-color-surface, #ffffff);
   border: 3px solid var(--mc-color-slate, #66707d);
 }
-.mc-timeline__item--past .mc-timeline__dot    { border-color: var(--mc-bucket-past, #b26a00); }
+.mc-timeline__item--past .mc-timeline__dot    { border-color: var(--mc-bucket-past, #9a5b00); }
 .mc-timeline__item--overdue .mc-timeline__dot { border-color: var(--mc-bucket-overdue, #c0392b); }
 .mc-timeline__item--due .mc-timeline__dot     { border-color: var(--mc-bucket-due, #1560a8); }
 .mc-timeline__item--soon .mc-timeline__dot    { border-color: var(--mc-bucket-soon, #66707d); }

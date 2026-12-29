@@ -161,7 +161,7 @@ const placed = computed(() => model.value !== null)
 /* Un point contesté se distingue par sa FORME autant que par sa couleur :
  * l'information ne doit jamais tenir à la seule teinte. */
 .mc-placer__existing--disputed {
-  background: var(--mc-bucket-past, #b26a00);
+  background: var(--mc-bucket-past, #9a5b00);
   border-radius: 2px;
 }
 
