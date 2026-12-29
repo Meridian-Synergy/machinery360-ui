@@ -34,7 +34,7 @@
     "@vue/test-utils": "^2.6.0",
     "eslint": "^10.17.0",
     "flag-icons": "^7.10.0",
-    "happy-dom": "^20.14.6",
+    "happy-dom": "^21.0.4",
     "storybook": "^10.6.11",
     "typescript": "^5.9.3",
     "vite": "^7.3.8",
