@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.16.1](https://github.com/Meridian-Synergy/machinery360-ui/compare/v0.16.0...v0.16.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* **theme:** boutons et liens lisibles en thème sombre ([#57](https://github.com/Meridian-Synergy/machinery360-ui/issues/57)) ([ca2370a](https://github.com/Meridian-Synergy/machinery360-ui/commit/ca2370a652e5911c4c8cbc98c6b415a0ae7f1743))
+
 ## [0.16.0](https://github.com/Meridian-Synergy/machinery360-ui/compare/v0.15.1...v0.16.0) (2026-08-12)
 
 
