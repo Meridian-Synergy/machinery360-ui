@@ -27,3 +27,6 @@ dist
 
 # WSL artifacts
 *:Zone.Identifier
+
+# Verrou posé par Storybook pendant un build
+.storybook/storybook.lock
