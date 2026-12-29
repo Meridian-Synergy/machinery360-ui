@@ -131,13 +131,12 @@ const spinnerSize = computed(() => (props.size === 'lg' ? 18 : props.size === 's
 .mc-button--md { padding: 10px 18px; font-size: var(--mc-text-sm, 0.875rem);  min-height: 44px; }
 .mc-button--lg { padding: 14px 26px; font-size: var(--mc-text-md, 1rem);      min-height: 52px; }
 
-/* Primary — bleu sur n'importe quelle surface. Le blanc dessus tient dans les
- * deux thèmes parce que c'est le BLEU qui est la constante, pas le fond de
- * page : en thème sombre le token bascule sur une teinte plus claire pour ne
- * pas tomber sous le seuil de contraste. */
+/* Primary — bleu sur n'importe quelle surface. Le bleu
+ * s'éclaircit en sombre pour se détacher du fond, donc le texte posé dessus
+ * s'inverse avec lui (`on-accent`) : le blanc n'y tenait que 2,96:1. */
 .mc-button--primary {
   background: var(--mc-color-blue, #1560a8);
-  color: #fff;
+  color: var(--mc-color-on-accent, #fff);
 }
 .mc-button--primary:hover:not(:disabled):not([aria-disabled='true']) {
   background: var(--mc-color-blue-dark, #0e4478);
@@ -155,12 +154,12 @@ const spinnerSize = computed(() => (props.size === 'lg' ? 18 : props.size === 's
 }
 
 .mc-button--warning {
-  background: var(--mc-color-warning, #b26a00);
-  color: #fff;
+  background: var(--mc-color-warning, #9a5b00);
+  color: var(--mc-color-on-accent, #fff);
 }
 .mc-button--danger {
   background: var(--mc-color-error, #c0392b);
-  color: #fff;
+  color: var(--mc-color-on-accent, #fff);
 }
 
 .mc-button--ghost {

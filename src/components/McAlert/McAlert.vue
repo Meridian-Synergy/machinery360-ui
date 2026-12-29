@@ -45,7 +45,7 @@ const role = computed(() => (props.assertive || props.variant === 'error' ? 'ale
 }
 .mc-alert--info    { --mc-alert-hue: var(--mc-color-info, #1e6fa8); }
 .mc-alert--success { --mc-alert-hue: var(--mc-color-success, #157f4b); }
-.mc-alert--warning { --mc-alert-hue: var(--mc-color-warning, #b26a00); }
+.mc-alert--warning { --mc-alert-hue: var(--mc-color-warning, #9a5b00); }
 .mc-alert--error   { --mc-alert-hue: var(--mc-color-error, #c0392b); }
 
 .mc-alert__title {

@@ -32,7 +32,7 @@
   --mc-color-steel-deep: #171D24;  /* Fond de page du thème sombre */
   --mc-color-steel-2:    #232C36;  /* Surface surélevée du thème sombre */
   --mc-color-slate:      #66707D;  /* Texte secondaire, bordures, placeholders */
-  --mc-color-amber:      #B26A00;  /* Attention — réservé aux échéances INCERTAINES (cf. seaux) */
+  --mc-color-amber:      #9A5B00;  /* Attention — réservé aux échéances INCERTAINES (cf. seaux) */
   --mc-color-white:      #FFFFFF;
 
   /* === Surfaces (light theme is the default — the public lookup is light) === */
@@ -44,7 +44,10 @@
 
   /* === Status === */
   --mc-color-success: #157F4B;
-  --mc-color-warning: #B26A00;
+  --mc-color-warning: #9A5B00;
+  /* Texte posé SUR une teinte pleine (action, attention, danger). Il s'inverse en
+   * sombre, où ces teintes s'éclaircissent : le blanc y tombait à 2,16:1. */
+  --mc-color-on-accent: #FFFFFF;
   --mc-color-error:   #C0392B;
   --mc-color-info:    #1E6FA8;
 
@@ -140,6 +143,11 @@
   /* Le bleu primaire tombe à 2.67:1 sur le fond sombre : on remonte la teinte
    * plutôt que de laisser un CTA illisible. */
   --mc-color-blue:    var(--mc-color-blue-light);
+  /* Le bleu de TEXTE et de survol : #0E4478 rendait 1,43:1 sur la surface sombre. */
+  --mc-color-blue-dark: var(--mc-color-blue-on-dark);
+  --mc-color-on-accent: var(--mc-color-steel-deep);
+  --mc-bucket-past:   var(--mc-color-warning);
+  --mc-bucket-soon:   var(--mc-color-muted);
 
   /* Status hues need lifting on dark surfaces to keep contrast. */
   --mc-color-success: #35C07A;

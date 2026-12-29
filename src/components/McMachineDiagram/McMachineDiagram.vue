@@ -151,7 +151,7 @@ const numbered = computed(() => props.points.map((p, i) => ({ ...p, n: i + 1, ..
   transition: r var(--mc-transition-fast, 0.1s ease);
 }
 .mc-diagram__num {
-  fill: #fff;
+  fill: var(--mc-color-on-accent, #fff);
   font-size: 10px;
   font-weight: 700;
   text-anchor: middle;
@@ -182,7 +182,7 @@ const numbered = computed(() => props.points.map((p, i) => ({ ...p, n: i + 1, ..
   height: 20px;
   border-radius: 50%;
   background: var(--mc-color-blue, #1560a8);
-  color: #fff;
+  color: var(--mc-color-on-accent, #fff);
   font-size: var(--mc-text-xs, 0.75rem);
   font-weight: 700;
   display: inline-flex;
